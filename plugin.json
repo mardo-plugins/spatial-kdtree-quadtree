@@ -1,0 +1,17 @@
+{
+  "api": 1,
+  "id": "mardo.spatial-kdtree-quadtree",
+  "name": "Spatial Partition Studio",
+  "description": "Build k-d trees, quadtrees and packed R-trees in Markdown. Visualize searches, measure pruning and copy verified matches or an SVG diagram offline.",
+  "version": "0.9.0",
+  "minMardo": "1.2.8",
+  "main": "main.js",
+  "scope": "editor",
+  "documents": ["*.md", "*.markdown", "*.mdown"],
+  "permissions": ["clipboard"],
+  "commands": [
+    {"id": "spatial.preview", "title": "Spatial Studio — Preview block"},
+    {"id": "spatial.svg", "title": "Spatial Studio — Copy SVG"},
+    {"id": "spatial.report", "title": "Spatial Studio — Copy verified results"}
+  ]
+}

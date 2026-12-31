@@ -1,0 +1,11 @@
+{
+  "name": "mardo.spatial-kdtree-quadtree",
+  "version": "0.9.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "scripts": {
+    "test": "node test/run.mjs && node test/property.test.mjs && node test/edge-cases.test.mjs",
+    "verify": "node test/verify.mjs"
+  }
+}
